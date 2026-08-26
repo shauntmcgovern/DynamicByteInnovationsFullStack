@@ -1,4 +1,13 @@
 You have to build the codesandbox.io with a Next.JS codebase'Shaun
+This project cannot'cannot get past the library firewall'#809
+Github Codespaces can setup this Next.JS project and so can codesandbox.io and I am using 
+the libraries myeclipse and after the command 'npm run dev' everything shuts down the libraries
+network connection sees it as un-safe and the entire project is no longer running. Making this
+only available on a personal CPU to run this codebase build and begin to test case it as well.
+I have another React.JS build and its for 'Coalition Technologies' I was able to access and pull
+the information from the .API now the next phase is this, organize the information into either objects, dictionaries or memos.
+I could hard-code it and span=key[] method does the loop for you in this way and displays each example patients information and so forth:809
+
 ## Nike Flow 🏃‍♂️👟
 
 A sleek and modern **Nike** e-commerce website built with ⚛️ **React** and 🎨 **Tailwind CSS**.  
