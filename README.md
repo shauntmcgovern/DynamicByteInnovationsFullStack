@@ -90,3 +90,6 @@ This will create an optimized production build in the `dist` directory.
 
 This project is for educational purposes and portfolio showcase.
 #809(t')
+'{:P}
+<img width="1794" height="889" alt="image" src="https://github.com/user-attachments/assets/4ed36c4f-3810-4576-b8cf-98bad1d0230d" />
+
