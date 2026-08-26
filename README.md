@@ -7,6 +7,7 @@ only available on a personal CPU to run this codebase build and begin to test ca
 I have another React.JS build and its for 'Coalition Technologies' I was able to access and pull
 the information from the .API now the next phase is this, organize the information into either objects, dictionaries or memos.
 I could hard-code it and span=key[] method does the loop for you in this way and displays each example patients information and so forth:809
+<img width="1794" height="889" alt="image" src="https://github.com/user-attachments/assets/f957d19c-3746-4b6b-83c4-05fc091f459d" />
 
 ## Nike Flow 🏃‍♂️👟
 
