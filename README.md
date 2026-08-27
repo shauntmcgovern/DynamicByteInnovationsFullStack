@@ -4,6 +4,17 @@ Github Codespaces can setup this Next.JS project and so can codesandbox.io and I
 the libraries myeclipse and after the command 'npm run dev' everything shuts down the libraries
 network connection sees it as un-safe and the entire project is no longer running. Making this
 only available on a personal CPU to run this codebase build and begin to test case it as well.
+Shaun has to use either Pinggy::('
+((http://localhost:5173))
+bash terminal command -- ssh -p 443 -R0:localhost:5173 a.pinggy.io
+-'You are not authenticated' ..tunnel will expire in 60 minutes.
+||' or either this one -- npm install ngrok --save-dev
+Create ngrok profile with github'credentials::('
+ngrok config add-authtoken <NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE>
+-- ngrok config add-authtoken $NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE
+so its available for new ((shells))'
+-- export NGROK_AUTHTOKEN=$NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE
+
 I have another React.JS build and its for 'Coalition Technologies' I was able to access and pull
 the information from the .API now the next phase is this, organize the information into either objects, dictionaries or memos.
 I could hard-code it and span=key[] method does the loop for you in this way and displays each example patients information and so forth:809
