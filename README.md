@@ -5,15 +5,22 @@ the libraries myeclipse and after the command 'npm run dev' everything shuts dow
 network connection sees it as un-safe and the entire project is no longer running. Making this
 only available on a personal CPU to run this codebase build and begin to test case it as well.
 Shaun has to use either Pinggy::('
+
 ((http://localhost:5173))
+
 bash terminal command -- ssh -p 443 -R0:localhost:5173 a.pinggy.io
 -'You are not authenticated' ..tunnel will expire in 60 minutes.
+
 ||' or either this one -- npm install ngrok --save-dev
 Create ngrok profile with github'credentials::('
 ngrok config add-authtoken <NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE>
 -- ngrok config add-authtoken $NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE
 so its available for new ((shells))'
 -- export NGROK_AUTHTOKEN=$NGROKWORKAROUNDPUBLICLIBRARYCPU_AUTHTOKEN_HERE
+
+the 'npm' was just update 3 days ago
+npm install eslint@latest eslint-plugin-react-refresh@latest --save-dev
+npm install eslint@latest --save-dev --legacy-peer-deps
 
 I have another React.JS build and its for 'Coalition Technologies' I was able to access and pull
 the information from the .API now the next phase is this, organize the information into either objects, dictionaries or memos.
